@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menü — Canpikafe</title>
+  <link rel="stylesheet" href="/canpikafe/css/style.css?v=10">
+</head>
+<body>
+<header>
+  <a class="logo" href="/canpikafe/tr/">
+    <img src="/canpikafe/img/logo.svg" alt="Canpikafe" class="logo-img">
+  </a>
+  <nav>
+    <a class="nav-home" href="/canpikafe/tr/">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M3 11l9-8 9 8"></path>
+        <path d="M5 10v10h14V10"></path>
+        <path d="M10 20v-6h4v6"></path>
+      </svg>
+      Ana Sayfa
+    </a>
+    <a class="active" href="/canpikafe/tr/menu.html">Menü</a>
+    <a href="/canpikafe/tr/about.html">Hakkımızda</a>
+  </nav>
+  <div class="lang-switch">
+    <a href="/canpikafe/menu.html">EN</a>
+    <a href="/canpikafe/tr/menu.html">TR</a>
+  </div>
+</header>
+
+<section class="hero">
+  <h1>MENÜMÜZ</h1>
+  <p>Taze hazırlanan yemekler, içecekler ve tatlılar.</p>
+</section>
+
+<section class="section" id="food">
+  <h2>Yemekler</h2>
+  <div id="food-list"></div>
+</section>
+
+<section class="section" id="drinks">
+  <h2>İçecekler</h2>
+  <div id="drinks-list"></div>
+</section>
+
+<section class="section" id="desserts">
+  <h2>Tatlılar</h2>
+  <div id="desserts-list"></div>
+</section>
+
+<footer>
+  <a class="footer-logo" href="/canpikafe/tr/">
+    <img src="/canpikafe/img/logo.svg" alt="Canpikafe" class="logo-img">
+  </a>
+  <nav>
+    <a class="nav-home" href="/canpikafe/tr/">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M3 11l9-8 9 8"></path>
+        <path d="M5 10v10h14V10"></path>
+        <path d="M10 20v-6h4v6"></path>
+      </svg>
+      Ana Sayfa
+    </a>
+    <a class="active" href="/canpikafe/tr/menu.html">Menü</a>
+    <a href="/canpikafe/tr/about.html">Hakkımızda</a>
+  </nav>
+  <div>© Canpikafe</div>
+</footer>
+
+<script>
+async function loadMenu() {
+  try {
+    const res = await fetch('/canpikafe/data/menu.json');
+    const data = await res.json();
+
+    function renderCategories(categories, containerId) {
+      const container = document.getElementById(containerId);
+      if (!container) return;
+
+      const isGrouped = Array.isArray(categories) && categories.length && categories[0].items;
+
+      if (!isGrouped) {
+        container.innerHTML = `<div class="menu-list">${renderItems(categories || [])}</div>`;
+        return;
+      }
+
+      container.innerHTML = categories.map(cat => `
+        <h3 class="category-title">${cat.category || ''}</h3>
+        <div class="menu-list">${renderItems(cat.items || [])}</div>
+      `).join('');
+    }
+
+    function renderItems(items) {
+      return (items || []).map(item => `
+        <div class="menu-row ${item.featured ? 'featured' : ''}">
+          ${item.image
+            ? `<img class="thumb" src="${item.image}" alt="${item.title}">`
+            : `<div class="thumb"></div>`}
+          <div class="info">
+            ${item.featured ? `<span class="badge">${item.badge || 'Öne Çıkan'}</span>` : ''}
+            <h3>${item.title}</h3>
+            <p>${item.description || ''}</p>
+          </div>
+          <div class="price">${item.price} ₺</div>
+        </div>
+      `).join('');
+    }
+
+    renderCategories(data.food, 'food-list');
+    renderCategories(data.drinks, 'drinks-list');
+    renderCategories(data.desserts, 'desserts-list');
+
+    if (location.hash) {
+      const target = document.querySelector(location.hash);
+      if (target) {
+        setTimeout(() => {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }, 100);
+      }
+    }
+  } catch (e) {
+    console.error('Menü yüklenemedi:', e);
+  }
+}
+loadMenu();
+</script>
+</body>
+</html>
