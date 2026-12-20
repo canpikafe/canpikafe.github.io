@@ -4,15 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Menu — Canpikafe</title>
-  <link rel="stylesheet" href="/canpikafe/css/style.css?v=10">
+  <link rel="stylesheet" href="/css/style.css?v=11">
 </head>
 <body>
 <header>
-  <a class="logo" href="/canpikafe/">
-    <img src="/canpikafe/img/logo.svg" alt="Canpikafe" class="logo-img">
+  <a class="logo" href="/">
+    <img src="/img/logo.svg" alt="Canpikafe" class="logo-img">
   </a>
   <nav>
-    <a class="nav-home" href="/canpikafe/">
+    <a class="nav-home" href="/">
       <svg viewBox="0 0 24 24" aria-hidden="true">
         <path d="M3 11l9-8 9 8"></path>
         <path d="M5 10v10h14V10"></path>
@@ -20,12 +20,12 @@
       </svg>
       Home
     </a>
-    <a class="active" href="/canpikafe/menu.html">Menu</a>
-    <a href="/canpikafe/about.html">About</a>
+    <a class="active" href="/menu.html">Menu</a>
+    <a href="/about.html">About</a>
   </nav>
   <div class="lang-switch">
-    <a href="/canpikafe/menu.html">EN</a>
-    <a href="/canpikafe/tr/menu.html">TR</a>
+    <a href="/menu.html">EN</a>
+    <a href="/tr/menu.html">TR</a>
   </div>
 </header>
 
@@ -50,11 +50,11 @@
 </section>
 
 <footer>
-  <a class="footer-logo" href="/canpikafe/">
-    <img src="/canpikafe/img/logo.svg" alt="Canpikafe" class="logo-img">
+  <a class="footer-logo" href="/">
+    <img src="/img/logo.svg" alt="Canpikafe" class="logo-img">
   </a>
   <nav>
-    <a class="nav-home" href="/canpikafe/">
+    <a class="nav-home" href="/">
       <svg viewBox="0 0 24 24" aria-hidden="true">
         <path d="M3 11l9-8 9 8"></path>
         <path d="M5 10v10h14V10"></path>
@@ -62,8 +62,8 @@
       </svg>
       Home
     </a>
-    <a class="active" href="/canpikafe/menu.html">Menu</a>
-    <a href="/canpikafe/about.html">About</a>
+    <a class="active" href="/menu.html">Menu</a>
+    <a href="/about.html">About</a>
   </nav>
   <div>© Canpikafe</div>
 </footer>
@@ -71,7 +71,7 @@
 <script>
 async function loadMenu() {
   try {
-    const res = await fetch('/canpikafe/data/menu.json');
+    const res = await fetch('/data/menu.json');
     const data = await res.json();
 
     function renderCategories(categories, containerId) {
