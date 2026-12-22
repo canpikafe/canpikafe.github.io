@@ -505,3 +505,13 @@ footer nav a:hover { color: var(--accent); }
     text-align: left;
   }
 }
+/* Оптимизация отрисовки изображений */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.menu-row .thumb {
+  content-visibility: auto;
+  contain-intrinsic-size: 120px 120px;
+}
