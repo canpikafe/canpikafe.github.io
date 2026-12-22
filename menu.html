@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Menu — Canpikafe</title>
-  <link rel="stylesheet" href="/css/style.css?v=11">
+  <link rel="stylesheet" href="/css/style.css?v=12">
 </head>
 <body>
 <header>
@@ -71,7 +71,7 @@
 <script>
 async function loadMenu() {
   try {
-    const res = await fetch('/data/menu.json');
+    const res = await fetch('/data/menu.json?v=' + Date.now());
     const data = await res.json();
 
     function renderCategories(categories, containerId) {
@@ -95,7 +95,7 @@ async function loadMenu() {
       return (items || []).map(item => `
         <div class="menu-row ${item.featured ? 'featured' : ''}">
           ${item.image
-            ? `<img class="thumb" src="${item.image}" alt="${item.title}">`
+            ? `<img class="thumb" src="${encodeURI(item.image)}" alt="${item.title}" loading="lazy" decoding="async" onerror="this.style.display='none'">`
             : `<div class="thumb"></div>`}
           <div class="info">
             ${item.featured ? `<span class="badge">${item.badge || 'Featured'}</span>` : ''}
