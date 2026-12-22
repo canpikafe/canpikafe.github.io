@@ -40,12 +40,14 @@
           "title": "Karışık Omlet / Mixed Omelet (with sausage and cheddar)",
           "description": "Omelet with sucuk (Turkish sausage) and cheddar. / Sucuk ve kaşar peynirli omlet.",
           "price": 0,
+          "image": "/public/uploads/Mixed_Omelet.png",
           "featured": false
         },
         {
           "title": "Kavurmalı Kaşarlı Omlet / Minced Meat and Cheddar Omelet",
           "description": "Omelet with sautéed minced meat and cheddar. / Kavurma ve kaşar peynirli omlet.",
           "price": 0,
+          "image": "/public/uploads/Minced_Meat_Omelet.png",
           "featured": false
         }
       ]
