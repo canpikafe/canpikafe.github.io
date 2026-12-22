@@ -7,7 +7,7 @@
           "title": "Kahvaltı Tabağı / Breakfast Plate",
           "description": "Assorted cheeses, olives, tomatoes, cucumbers, eggs, sucuk, jam, and fresh bread. / Beyaz peynir, kaşar, zeytin, domates, salatalık, yumurta, sucuk, reçel ve taze ekmek çeşitleri.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1561043433-aaf687c4cf04?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         }
@@ -20,7 +20,7 @@
           "title": "Sade Omlet / Plain Omelet",
           "description": "Fluffy eggs cooked with butter and a pinch of salt. / Tereyağı ve bir tutam tuz ile pişirilmiş yumurta.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1510693206972-df098062cb71?auto=format&fit=crop&w=400&q=80",
+          "image": "/uploads/sade-omlet.jpg",
           "featured": false,
           "badge": ""
         },
@@ -28,7 +28,7 @@
           "title": "Peynirli Omlet / Cheese Omelet with Herbs",
           "description": "Omelet filled with lor cheese and fresh herbs. / Lor peyniri ve taze otlar ile doldurulmuş omlet.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -36,7 +36,7 @@
           "title": "Kaşarlı Omlet / Cheddar Omelet",
           "description": "Omelet with melted cheddar cheese. / Eritilmiş kaşar peynirli omlet.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1494597564530-871f2b93ac55?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -44,7 +44,7 @@
           "title": "Karışık Omlet / Mixed Omelet (with sausage and cheddar)",
           "description": "Omelet with sucuk (Turkish sausage) and cheddar. / Sucuk ve kaşar peynirli omlet.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -52,7 +52,7 @@
           "title": "Kavurmalı Kaşarlı Omlet / Minced Meat and Cheddar Omelet",
           "description": "Omelet with sautéed minced meat and cheddar. / Kavurma ve kaşar peynirli omlet.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1608039829572-78524f79c4c7?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         }
@@ -65,7 +65,7 @@
           "title": "Sahanda Yumurta / Pan-Fried Eggs",
           "description": "Eggs fried in a pan with butter. / Tereyağında tavada pişirilmiş yumurta.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -73,7 +73,7 @@
           "title": "Peynirli Yumurta / Cheese Eggs",
           "description": "Pan-fried eggs with cheese. / Peynirli tavada yumurta.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -81,7 +81,7 @@
           "title": "Sucuklu Yumurta / Sausage Eggs",
           "description": "Pan-fried eggs with Turkish sucuk. / Sucuklu tavada yumurta.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -89,7 +89,7 @@
           "title": "Kavurmalı Yumurta / Minced Meat Eggs",
           "description": "Pan-fried eggs with sautéed minced meat. / Kavurmalı tavada yumurta.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1608039829572-78524f79c4c7?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         }
@@ -102,15 +102,15 @@
           "title": "Sucuklu Tost / Sausage Toast",
           "description": "Toasted bread with sucuk and melted cheese. / Sucuk ve eritilmiş peynirli tost.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
         {
           "title": "Çift Kaşarlı Tost / Double Cheddar Toast",
-          "description": "Toasted bread with double portion of cheddar. / Çift porsiyon kaşarlı tost.",
+          "description": "Toasted bread with toasted bread and double portion of cheddar. / Çift porsiyon kaşarlı tost.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -118,7 +118,7 @@
           "title": "Karışık Tost / Mixed Toast",
           "description": "Toasted bread with cheese, sucuk, and tomato. / Peynir, sucuk ve domatesli karışık tost.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -126,7 +126,7 @@
           "title": "Kaşarlı Tost / Cheddar Toast",
           "description": "Classic toasted bread with melted cheddar. / Eritilmiş kaşarlı klasik tost.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -134,7 +134,7 @@
           "title": "Kavurmalı Kaşarlı Tost / Minced Meat and Cheddar Toast",
           "description": "Toasted bread with minced meat and cheddar. / Kavurma ve kaşarlı tost.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -142,7 +142,7 @@
           "title": "Beyaz Peynirli Tost / White Cheese Toast",
           "description": "Toasted bread with white cheese. / Beyaz peynirli tost.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         }
@@ -155,7 +155,7 @@
           "title": "Kaşarlı Gözleme / Cheddar Gozleme",
           "description": "Thin flatbread stuffed with cheddar cheese. / Kaşar peynirli ince gözleme.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -163,7 +163,7 @@
           "title": "Kaşarlı Çedarlı Gözleme / Cheddar and Cheddar Gozleme",
           "description": "Flatbread with a mix of cheddar cheeses. / Karışık çedarlı gözleme.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -171,7 +171,7 @@
           "title": "Kaşarlı Çedarlı Sucuklu Gözleme / Cheddar, Cheddar and Sausage Gozleme",
           "description": "Flatbread with cheddar, sucuk, and spices. / Kaşar, sucuk ve baharatlı gözleme.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -179,7 +179,7 @@
           "title": "Kaşarlı Kavurmalı Gözleme / Minced Meat and Cheddar Gozleme",
           "description": "Flatbread with minced meat and cheddar. / Kavurma ve kaşarlı gözleme.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -187,7 +187,7 @@
           "title": "Kaşarlı, Mısırlı, Tonbalıklı Gözleme / Cheddar, Corn and Tuna Gozleme",
           "description": "Flatbread with cheddar, corn, and tuna. / Kaşar, mısır ve ton balıklı gözleme.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -195,7 +195,7 @@
           "title": "Beyaz Peynirli Gözleme / White Cheese Gozleme",
           "description": "Flatbread with white cheese and parsley. / Beyaz peynir ve maydanozlu gözleme.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -203,7 +203,7 @@
           "title": "Ispanaklı Gözleme / Spinach Gozleme",
           "description": "Flatbread stuffed with sautéed spinach. / Ispanaklı gözleme.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -211,7 +211,7 @@
           "title": "Ispanaklı, Kaşarlı Gözleme / Spinach and Cheddar Gozleme",
           "description": "Flatbread with spinach and cheddar cheese. / Ispanak ve kaşarlı gözleme.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         }
@@ -224,7 +224,7 @@
           "title": "Soğuk Sandviç / Cold Sandwich",
           "description": "Cold sandwich with cheese, tomato, and cucumber. / Peynir, domates ve salatalıklı soğuk sandviç.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -232,7 +232,7 @@
           "title": "Köfte Sandviç / Minced Meat Sandwich",
           "description": "Sandwich with Turkish meatballs (köfte). / Köfteli sandviç.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -240,7 +240,7 @@
           "title": "Ton Balıklı Sandviç / Tuna Sandwich",
           "description": "Sandwich with tuna, lettuce, and tomato. / Ton balıklı, marul ve domatesli sandviç.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -248,7 +248,7 @@
           "title": "Beyaz Peynirli Sandviç / White Cheese Sandwich",
           "description": "Sandwich with white cheese and herbs. / Beyaz peynirli ve otlu sandviç.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         }
@@ -261,7 +261,7 @@
           "title": "Köfte / Minced Meat",
           "description": "Grilled Turkish meatballs served with salad. / Izgara köfte, salata ile servis edilir.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1529042410759-befb1204b468?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -269,7 +269,7 @@
           "title": "Menemen / Menemen",
           "description": "Scrambled eggs with tomatoes, peppers, and spices. / Domates, biber ve baharatlı yumurta yemeği.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1561043433-aaf687c4cf04?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -277,7 +277,7 @@
           "title": "Canpi Burger / Canpi Burger",
           "description": "Homemade burger with beef patty, cheese, and salad. / Ev yapımı köfte, peynir ve salatalı burger.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         }
@@ -290,7 +290,7 @@
           "title": "Mevsim Salatası / Seasonal Salad",
           "description": "Fresh seasonal greens with olive oil and lemon. / Zeytinyağı ve limonlu taze mevsim yeşillikleri.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -298,7 +298,7 @@
           "title": "Ton Balıklı Salata / Tuna Salad",
           "description": "Green salad topped with tuna and olives. / Ton balığı ve zeytinli yeşil salata.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -306,7 +306,7 @@
           "title": "Akdeniz Salata / Mediterranean Salad",
           "description": "Tomato, cucumber, onion, and feta cheese salad. / Domates, salatalık, soğan ve beyaz peynirli salata.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -314,7 +314,7 @@
           "title": "Peynirli Akdeniz Salata / Cheese Mediterranean Salad",
           "description": "Mediterranean salad with extra cheese. / Ekstra peynirli Akdeniz salatası.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         }
@@ -329,7 +329,7 @@
           "title": "Americano / Americano",
           "description": "Espresso with hot water. / Sıcak su ile espresso.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -337,7 +337,7 @@
           "title": "Cappuccino / Cappuccino",
           "description": "Espresso with steamed milk and foam. / Buharlı süt ve köpüklü espresso.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -345,7 +345,7 @@
           "title": "Espresso / Espresso",
           "description": "Strong Italian-style coffee. / Güçlü İtalyan usulü kahve.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -353,7 +353,7 @@
           "title": "Double Espresso / Double Espresso",
           "description": "Double shot of espresso. / Çift shot espresso.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -361,7 +361,7 @@
           "title": "Filtre Kahve / Filter Coffee",
           "description": "Brewed filter coffee. / Demlenmiş filtre kahve.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -369,7 +369,7 @@
           "title": "Sütlü Filtre Kahve / Milk Filter Coffee",
           "description": "Filter coffee with milk. / Sütlü filtre kahve.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -377,7 +377,7 @@
           "title": "Latte / Latte",
           "description": "Espresso with steamed milk. / Buharlı sütlü espresso.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -385,7 +385,7 @@
           "title": "Türk Kahvesi / Turkish Coffee",
           "description": "Traditional Turkish coffee brewed in a cezve. / Cezvede pişirilen geleneksel Türk kahvesi.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -393,7 +393,7 @@
           "title": "Double Türk Kahvesi / Double Turkish Coffee",
           "description": "Double serving of Turkish coffee. / Çift porsiyon Türk kahvesi.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -401,7 +401,7 @@
           "title": "Sahlep / Sahlep",
           "description": "Hot milk drink with salep powder and cinnamon. / Salep tozu ve tarçınlı sıcak süt içeceği.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -409,7 +409,7 @@
           "title": "Nescafe / Nescafe",
           "description": "Instant coffee. / Hazır kahve.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -417,7 +417,7 @@
           "title": "Sütlü Nescafe / Milk Nescafe",
           "description": "Instant coffee with milk. / Sütlü hazır kahve.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -425,7 +425,7 @@
           "title": "Sıcak Çikolata / Hot Chocolate",
           "description": "Rich hot chocolate. / Yoğun sıcak çikolata.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1542990253-0d0f5be5f0ed?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -433,7 +433,7 @@
           "title": "Sütlü Türk Kahvesi / Milk Turkish Coffee",
           "description": "Turkish coffee with milk. / Sütlü Türk kahvesi.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -441,7 +441,7 @@
           "title": "Bardak Çay / Cup of Tea",
           "description": "Turkish tea served in a glass. / Bardakta servis edilen Türk çayı.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -449,7 +449,7 @@
           "title": "Fincan Çay / Cup of Tea in a Cup",
           "description": "Turkish tea served in a cup. / Fincanda servis edilen Türk çayı.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -457,7 +457,7 @@
           "title": "Bitki Çayları / Herbal Teas",
           "description": "Assorted herbal teas. / Çeşitli bitki çayları.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -465,7 +465,7 @@
           "title": "Süt / Milk",
           "description": "Hot milk. / Sıcak süt.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -473,7 +473,7 @@
           "title": "Ballı Süt / Honey Milk",
           "description": "Hot milk with honey. / Ballı sıcak süt.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         }
@@ -486,7 +486,7 @@
           "title": "Meyve Suyu / Fruit Juice",
           "description": "Assorted fruit juices. / Çeşitli meyve suları.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -494,7 +494,7 @@
           "title": "Cola / Cola",
           "description": "Chilled cola. / Soğuk kola.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1554866585-cd94860890b7?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -502,7 +502,7 @@
           "title": "Fanta / Fanta",
           "description": "Chilled orange soda. / Soğuk portakallı gazoz.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1624517452488-04869289c4ca?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -510,7 +510,7 @@
           "title": "Ice Tea / Iced Tea",
           "description": "Chilled iced tea. / Soğuk buzlu çay.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -518,7 +518,7 @@
           "title": "Maden Suyu / Mineral Water",
           "description": "Sparkling mineral water. / Maden suyu.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1564419320461-6870880221ad?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -526,7 +526,7 @@
           "title": "Meyveli Maden Suyu / Fruit Mineral Water",
           "description": "Fruit-flavored mineral water. / Meyveli maden suyu.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1564419320461-6870880221ad?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -534,7 +534,7 @@
           "title": "Su / Water",
           "description": "Still water. / Su.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -542,7 +542,7 @@
           "title": "Soğuk Kahve / Cold Coffee",
           "description": "Chilled coffee. / Soğuk kahve.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -550,7 +550,7 @@
           "title": "Sütlü Soğuk Kahve / Milk Cold Coffee",
           "description": "Cold coffee with milk. / Sütlü soğuk kahve.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -558,7 +558,7 @@
           "title": "Ayran / Ayran",
           "description": "Traditional yogurt drink. / Geleneksel yoğurt içeceği.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1571167530149-c1105da4c2c7?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -566,7 +566,7 @@
           "title": "Churchill / Churchill",
           "description": "Refreshing drink with mineral water, lemon, and salt. / Maden suyu, limon ve tuzlu ferahlatıcı içecek.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -574,7 +574,7 @@
           "title": "Gazoz / Soda",
           "description": "Traditional Turkish soda. / Geleneksel Türk gazozu.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1624517452488-04869289c4ca?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         }
@@ -589,7 +589,7 @@
           "title": "Tiramisu / Tiramisu",
           "description": "Coffee-soaked ladyfingers with mascarpone cream. / Kahveye batırılmış kedidili bisküvi ve mascarpone kreması.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -597,7 +597,7 @@
           "title": "Browni / Brownie",
           "description": "Chocolate brownie. / Çikolatalı browni.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -613,7 +613,7 @@
           "title": "Havuçlu Muhallebili Tatlı / Carrot Semolina Dessert",
           "description": "Carrot, semolina, and milk pudding dessert. / Havuç, irmik ve sütlü muhallebi tatlısı.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -621,7 +621,7 @@
           "title": "Magnolya / Magnolia",
           "description": "Creamy dessert with milk, cream, and cookies. / Süt, krema ve bisküvili kremsi tatlı.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1541783245831-57d6fb0926d3?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -629,7 +629,7 @@
           "title": "Sütlaç / Rice Pudding",
           "description": "Traditional Turkish rice pudding. / Geleneksel Türk sütlacı.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -637,7 +637,7 @@
           "title": "Kurabiye / Cookies",
           "description": "Homemade Turkish cookies. / Ev yapımı Türk kurabiyeleri.",
           "price": 0,
-          "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=400&q=80",
+          "image": "",
           "featured": false,
           "badge": ""
         }
