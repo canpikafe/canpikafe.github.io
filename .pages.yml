@@ -1,6 +1,7 @@
 media:
   input: public/uploads
   output: /uploads
+  extensions: [jpg, jpeg, png, webp, gif, svg]
 
 content:
   - name: menu
@@ -36,6 +37,7 @@ content:
               - name: image
                 type: image
                 label: Photo
+                extensions: [jpg, jpeg, png, webp, gif, svg]
               - name: featured
                 type: boolean
                 label: Dish of the Day / Special
@@ -72,6 +74,7 @@ content:
               - name: image
                 type: image
                 label: Photo
+                extensions: [jpg, jpeg, png, webp, gif, svg]
               - name: featured
                 type: boolean
                 label: Special
@@ -108,6 +111,7 @@ content:
               - name: image
                 type: image
                 label: Photo
+                extensions: [jpg, jpeg, png, webp, gif, svg]
               - name: featured
                 type: boolean
                 label: Special
