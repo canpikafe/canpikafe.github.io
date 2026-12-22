@@ -20,7 +20,7 @@
           "title": "Sade Omlet / Plain Omelet",
           "description": "Fluffy eggs cooked with butter and a pinch of salt. / Tereyağı ve bir tutam tuz ile pişirilmiş yumurta.",
           "price": 0,
-          "image": "/uploads/sade-omlet.jpg",
+          "image": "",
           "featured": false,
           "badge": ""
         },
@@ -108,7 +108,7 @@
         },
         {
           "title": "Çift Kaşarlı Tost / Double Cheddar Toast",
-          "description": "Toasted bread with toasted bread and double portion of cheddar. / Çift porsiyon kaşarlı tost.",
+          "description": "Toasted bread with double portion of cheddar. / Çift porsiyon kaşarlı tost.",
           "price": 0,
           "image": "",
           "featured": false,
