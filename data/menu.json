@@ -7,7 +7,7 @@
           "title": "Kahvaltı Tabağı / Breakfast Plate",
           "description": "Shredded kaşar cheese, sliced kaşar cheese, white cheese (beyaz peynir), salami, boiled egg, sigara böreği, tomato slices, cucumber slices, green chili pepper, parsley, arugula, prunes, red jam, honey, and butter / Rendelenmiş kaşar peyniri, dilim kaşar peyniri, beyaz peynir, salam, haşlanmış yumurta, sigara böreği, domates dilimleri, salatalık dilimleri, sivri biber, maydanoz, roka, kuru erik, kırmızı reçel, bal ve tereyağı.",
           "price": 0,
-          "image": "/uploads/Breakfast Plate.png",
+          "image": "/public/uploads/Breakfast_Plate.png",
           "featured": false
         }
       ]
