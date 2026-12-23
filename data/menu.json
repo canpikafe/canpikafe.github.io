@@ -59,24 +59,28 @@
           "title": "Sahanda Yumurta / Pan-Fried Eggs",
           "description": "Eggs fried in a pan with butter. / Tereyağında tavada pişirilmiş yumurta.",
           "price": 0,
+          "image": "/public/uploads/sahanda_yumurta.png",
           "featured": false
         },
         {
           "title": "Peynirli Yumurta / Cheese Eggs",
           "description": "Pan-fried eggs with cheese. / Peynirli tavada yumurta.",
           "price": 0,
+          "image": "/public/uploads/Peynirli_Yumurta.png",
           "featured": false
         },
         {
           "title": "Sucuklu Yumurta / Sausage Eggs",
           "description": "Pan-fried eggs with Turkish sucuk. / Sucuklu tavada yumurta.",
           "price": 0,
+          "image": "/public/uploads/Sucuklu_Yumurta.png",
           "featured": false
         },
         {
           "title": "Kavurmalı Yumurta / Minced Meat Eggs",
           "description": "Pan-fried eggs with sautéed minced meat. / Kavurmalı tavada yumurta.",
           "price": 0,
+          "image": "/public/uploads/Kavurmalı_Yumurta.png",
           "featured": false
         }
       ]
