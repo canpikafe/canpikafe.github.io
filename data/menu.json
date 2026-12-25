@@ -600,6 +600,7 @@
           "title": "Kurabiye / Cookies",
           "description": "Homemade Turkish cookies. / Ev yapımı Türk kurabiyeleri.",
           "price": 0,
+          "image": "/public/uploads/Kurabiye.jpg",
           "featured": false,
           "hidden": false
         }
