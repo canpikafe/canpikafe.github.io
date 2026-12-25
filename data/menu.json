@@ -290,6 +290,7 @@
           "title": "Mevsim Salatası / Seasonal Salad",
           "description": "Fresh seasonal greens with olive oil and lemon. / Zeytinyağı ve limonlu taze mevsim yeşillikleri.",
           "price": 0,
+          "image": "/public/uploads/Mevsim_Salatası .jpg",
           "featured": false,
           "hidden": false
         },
@@ -297,6 +298,7 @@
           "title": "Ton Balıklı Salata / Tuna Salad",
           "description": "Green salad topped with tuna and olives. / Ton balığı ve zeytinli yeşil salata.",
           "price": 0,
+          "image": "/public/uploads/Tuna_Salad.jpg",
           "featured": false,
           "hidden": false
         },
@@ -304,6 +306,7 @@
           "title": "Akdeniz Salata / Mediterranean Salad",
           "description": "Tomato, cucumber, onion, and feta cheese salad. / Domates, salatalık, soğan ve beyaz peynirli salata.",
           "price": 0,
+          "image": "/public/uploads/Akdeniz_Salata.jpg",
           "featured": false,
           "hidden": false
         },
@@ -311,6 +314,7 @@
           "title": "Peynirli Akdeniz Salata / Cheese Mediterranean Salad",
           "description": "Mediterranean salad with extra cheese. / Ekstra peynirli Akdeniz salatası.",
           "price": 0,
+          "image": "/public/uploads/Peynirli_Akdeniz_Salata.jpg",
           "featured": false,
           "hidden": false
         }
