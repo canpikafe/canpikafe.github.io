@@ -224,6 +224,7 @@
           "title": "Soğuk Sandviç / Cold Sandwich",
           "description": "Cold sandwich with cheese, tomato, and cucumber. / Peynir, domates ve salatalıklı soğuk sandviç.",
           "price": 0,
+          "image": "/public/uploads/Mixed_Toast.png",
           "featured": false,
           "hidden": false
         },
