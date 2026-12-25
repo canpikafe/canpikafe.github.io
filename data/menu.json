@@ -155,6 +155,7 @@
           "title": "Kaşarlı Gözleme / Cheddar Gozleme",
           "description": "Thin flatbread stuffed with cheddar cheese. / Kaşar peynirli ince gözleme.",
           "price": 0,
+          "image": "/public/uploads/Cheddar _Gozleme.jpg",
           "featured": false,
           "hidden": false
         },
@@ -162,6 +163,7 @@
           "title": "Kaşarlı Çedarlı Gözleme / Cheddar and Cheddar Gozleme",
           "description": "Flatbread with a mix of cheddar cheeses. / Karışık çedarlı gözleme.",
           "price": 0,
+          "image": "/public/uploads/Chedda_and_Cheddar_Gozleme.jpg",
           "featured": false,
           "hidden": false
         },
@@ -169,6 +171,7 @@
           "title": "Kaşarlı Çedarlı Sucuklu Gözleme / Cheddar, Cheddar and Sausage Gozleme",
           "description": "Flatbread with cheddar, sucuk, and spices. / Kaşar, sucuk ve baharatlı gözleme.",
           "price": 0,
+          "image": "/public/uploads/Sausage_Gozleme.jpg",
           "featured": false,
           "hidden": false
         },
@@ -176,6 +179,7 @@
           "title": "Kaşarlı Kavurmalı Gözleme / Minced Meat and Cheddar Gozleme",
           "description": "Flatbread with minced meat and cheddar. / Kavurma ve kaşarlı gözleme.",
           "price": 0,
+          "image": "/public/uploads/Minced_Meat_and_Cheddar_Gozleme.jpg",
           "featured": false,
           "hidden": false
         },
@@ -183,6 +187,7 @@
           "title": "Kaşarlı, Mısırlı, Tonbalıklı Gözleme / Cheddar, Corn and Tuna Gozleme",
           "description": "Flatbread with cheddar, corn, and tuna. / Kaşar, mısır ve ton balıklı gözleme.",
           "price": 0,
+          "image": "/public/uploads/Cheddar_Corn_and_Tuna_Gozleme.jpg",
           "featured": false,
           "hidden": false
         },
@@ -190,6 +195,7 @@
           "title": "Beyaz Peynirli Gözleme / White Cheese Gozleme",
           "description": "Flatbread with white cheese and parsley. / Beyaz peynir ve maydanozlu gözleme.",
           "price": 0,
+          "image": "/public/uploads/White_Cheese_Gozleme.jpg",
           "featured": false,
           "hidden": false
         },
@@ -197,6 +203,7 @@
           "title": "Ispanaklı Gözleme / Spinach Gozleme",
           "description": "Flatbread stuffed with sautéed spinach. / Ispanaklı gözleme.",
           "price": 0,
+          "image": "/public/uploads/Spinach_Gozleme.jpg",
           "featured": false,
           "hidden": false
         },
@@ -204,6 +211,7 @@
           "title": "Ispanaklı, Kaşarlı Gözleme / Spinach and Cheddar Gozleme",
           "description": "Flatbread with spinach and cheddar cheese. / Ispanak ve kaşarlı gözleme.",
           "price": 0,
+          "image": "/public/uploads/Spinach_and_Cheddar_Gozleme.jpg",
           "featured": false,
           "hidden": false
         }
