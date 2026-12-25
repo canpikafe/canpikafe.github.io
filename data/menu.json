@@ -118,7 +118,7 @@
           "title": "Karışık Tost / Mixed Toast",
           "description": "Toasted bread with cheese, sucuk, and tomato. / Peynir, sucuk ve domatesli karışık tost.",
           "price": 0,
-          "image": "/public/uploads/Mixed_Toast.png",
+          "image": "/public/uploads/Mixed_Toast.jpg",
           "featured": false,
           "hidden": false
         },
