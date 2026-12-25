@@ -232,6 +232,7 @@
           "title": "Köfte Sandviç / Minced Meat Sandwich",
           "description": "Sandwich with Turkish meatballs (köfte). / Köfteli sandviç.",
           "price": 0,
+          "image": "/public/uploads/Minced_Meat_Sandwich.jpg",
           "featured": false,
           "hidden": false
         },
@@ -239,6 +240,7 @@
           "title": "Ton Balıklı Sandviç / Tuna Sandwich",
           "description": "Sandwich with tuna, lettuce, and tomato. / Ton balıklı, marul ve domatesli sandviç.",
           "price": 0,
+          "image": "/public/uploads/Tuna_Sandwich.jpg",
           "featured": false,
           "hidden": false
         },
@@ -246,6 +248,7 @@
           "title": "Beyaz Peynirli Sandviç / White Cheese Sandwich",
           "description": "Sandwich with white cheese and herbs. / Beyaz peynirli ve otlu sandviç.",
           "price": 0,
+          "image": "/public/uploads/White_Cheese_Sandwich.jpg",
           "featured": false,
           "hidden": false
         }
