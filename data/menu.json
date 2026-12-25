@@ -8,7 +8,8 @@
           "description": "Shredded kaşar cheese, sliced kaşar cheese, white cheese (beyaz peynir), salami, boiled egg, sigara böreği, tomato slices, cucumber slices, green chili pepper, parsley, arugula, prunes, red jam, honey, and butter / Rendelenmiş kaşar peyniri, dilim kaşar peyniri, beyaz peynir, salam, haşlanmış yumurta, sigara böreği, domates dilimleri, salatalık dilimleri, sivri biber, maydanoz, roka, kuru erik, kırmızı reçel, bal ve tereyağı.",
           "price": 0,
           "image": "/public/uploads/Breakfast_Plate.png",
-          "featured": false
+          "featured": false,
+          "hidden": false
         }
       ]
     },
@@ -20,35 +21,40 @@
           "description": "Fluffy eggs cooked with butter and a pinch of salt. / Tereyağı ve bir tutam tuz ile pişirilmiş yumurta.",
           "price": 0,
           "image": "/public/uploads/Sade_Omlet2.png",
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Peynirli Omlet / Cheese Omelet with Herbs",
           "description": "Omelet filled with lor cheese and fresh herbs. / Lor peyniri ve taze otlar ile doldurulmuş omlet.",
           "price": 0,
           "image": "/public/uploads/Peynirli_Omlet.png",
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Kaşarlı Omlet / Cheddar Omelet",
           "description": "Omelet with melted cheddar cheese. / Eritilmiş kaşar peynirli omlet.",
           "price": 0,
           "image": "/public/uploads/Cheddar_Omelet.png",
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Karışık Omlet / Mixed Omelet (with sausage and cheddar)",
           "description": "Omelet with sucuk (Turkish sausage) and cheddar. / Sucuk ve kaşar peynirli omlet.",
           "price": 0,
           "image": "/public/uploads/Mixed_Omelet.png",
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Kavurmalı Kaşarlı Omlet / Minced Meat and Cheddar Omelet",
           "description": "Omelet with sautéed minced meat and cheddar. / Kavurma ve kaşar peynirli omlet.",
           "price": 0,
           "image": "/public/uploads/Minced_Meat_Omelet.png",
-          "featured": false
+          "featured": false,
+          "hidden": false
         }
       ]
     },
@@ -60,28 +66,32 @@
           "description": "Eggs fried in a pan with butter. / Tereyağında tavada pişirilmiş yumurta.",
           "price": 0,
           "image": "/public/uploads/sahanda_yumurta.png",
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Peynirli Yumurta / Cheese Eggs",
           "description": "Pan-fried eggs with cheese. / Peynirli tavada yumurta.",
           "price": 0,
           "image": "/public/uploads/Peynirli_Yumurta.png",
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Sucuklu Yumurta / Sausage Eggs",
           "description": "Pan-fried eggs with Turkish sucuk. / Sucuklu tavada yumurta.",
           "price": 0,
           "image": "/public/uploads/Sucuklu_Yumurta.png",
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Kavurmalı Yumurta / Minced Meat Eggs",
           "description": "Pan-fried eggs with sautéed minced meat. / Kavurmalı tavada yumurta.",
           "price": 0,
           "image": "/public/uploads/Kavurmalı_Yumurta.png",
-          "featured": false
+          "featured": false,
+          "hidden": false
         }
       ]
     },
@@ -92,37 +102,49 @@
           "title": "Sucuklu Tost / Sausage Toast",
           "description": "Toasted bread with sucuk and melted cheese. / Sucuk ve eritilmiş peynirli tost.",
           "price": 0,
-          "featured": false
+          "image": "/public/uploads/Sucuklu_Tost .jpg",
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Çift Kaşarlı Tost / Double Cheddar Toast",
           "description": "Toasted bread with double portion of cheddar. / Çift porsiyon kaşarlı tost.",
           "price": 0,
-          "featured": false
+          "image": "/public/uploads/Double_Cheddar_Toast.jpg",
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Karışık Tost / Mixed Toast",
           "description": "Toasted bread with cheese, sucuk, and tomato. / Peynir, sucuk ve domatesli karışık tost.",
           "price": 0,
-          "featured": false
+          "image": "/public/uploads/Mixed_Toast.png",
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Kaşarlı Tost / Cheddar Toast",
           "description": "Classic toasted bread with melted cheddar. / Eritilmiş kaşarlı klasik tost.",
           "price": 0,
-          "featured": false
+          "image": "/public/uploads/Cheddar_Toast.jpg",
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Kavurmalı Kaşarlı Tost / Minced Meat and Cheddar Toast",
           "description": "Toasted bread with minced meat and cheddar. / Kavurma ve kaşarlı tost.",
           "price": 0,
-          "featured": false
+          "image": "/public/uploads/Kavurmalı_Kasarlı_Tost.jpg",
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Beyaz Peynirli Tost / White Cheese Toast",
           "description": "Toasted bread with white cheese. / Beyaz peynirli tost.",
           "price": 0,
-          "featured": false
+          "image": "/public/uploads/Beyaz_Peynirli _Tost.jpg",
+          "featured": false,
+          "hidden": false
         }
       ]
     },
@@ -133,49 +155,57 @@
           "title": "Kaşarlı Gözleme / Cheddar Gozleme",
           "description": "Thin flatbread stuffed with cheddar cheese. / Kaşar peynirli ince gözleme.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Kaşarlı Çedarlı Gözleme / Cheddar and Cheddar Gozleme",
           "description": "Flatbread with a mix of cheddar cheeses. / Karışık çedarlı gözleme.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Kaşarlı Çedarlı Sucuklu Gözleme / Cheddar, Cheddar and Sausage Gozleme",
           "description": "Flatbread with cheddar, sucuk, and spices. / Kaşar, sucuk ve baharatlı gözleme.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Kaşarlı Kavurmalı Gözleme / Minced Meat and Cheddar Gozleme",
           "description": "Flatbread with minced meat and cheddar. / Kavurma ve kaşarlı gözleme.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Kaşarlı, Mısırlı, Tonbalıklı Gözleme / Cheddar, Corn and Tuna Gozleme",
           "description": "Flatbread with cheddar, corn, and tuna. / Kaşar, mısır ve ton balıklı gözleme.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Beyaz Peynirli Gözleme / White Cheese Gozleme",
           "description": "Flatbread with white cheese and parsley. / Beyaz peynir ve maydanozlu gözleme.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Ispanaklı Gözleme / Spinach Gozleme",
           "description": "Flatbread stuffed with sautéed spinach. / Ispanaklı gözleme.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Ispanaklı, Kaşarlı Gözleme / Spinach and Cheddar Gozleme",
           "description": "Flatbread with spinach and cheddar cheese. / Ispanak ve kaşarlı gözleme.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         }
       ]
     },
@@ -186,25 +216,29 @@
           "title": "Soğuk Sandviç / Cold Sandwich",
           "description": "Cold sandwich with cheese, tomato, and cucumber. / Peynir, domates ve salatalıklı soğuk sandviç.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Köfte Sandviç / Minced Meat Sandwich",
           "description": "Sandwich with Turkish meatballs (köfte). / Köfteli sandviç.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Ton Balıklı Sandviç / Tuna Sandwich",
           "description": "Sandwich with tuna, lettuce, and tomato. / Ton balıklı, marul ve domatesli sandviç.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Beyaz Peynirli Sandviç / White Cheese Sandwich",
           "description": "Sandwich with white cheese and herbs. / Beyaz peynirli ve otlu sandviç.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         }
       ]
     },
@@ -215,19 +249,22 @@
           "title": "Köfte / Minced Meat",
           "description": "Grilled Turkish meatballs served with salad. / Izgara köfte, salata ile servis edilir.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Menemen / Menemen",
           "description": "Scrambled eggs with tomatoes, peppers, and spices. / Domates, biber ve baharatlı yumurta yemeği.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Canpi Burger / Canpi Burger",
           "description": "Homemade burger with beef patty, cheese, and salad. / Ev yapımı köfte, peynir ve salatalı burger.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         }
       ]
     },
@@ -238,25 +275,29 @@
           "title": "Mevsim Salatası / Seasonal Salad",
           "description": "Fresh seasonal greens with olive oil and lemon. / Zeytinyağı ve limonlu taze mevsim yeşillikleri.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Ton Balıklı Salata / Tuna Salad",
           "description": "Green salad topped with tuna and olives. / Ton balığı ve zeytinli yeşil salata.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Akdeniz Salata / Mediterranean Salad",
           "description": "Tomato, cucumber, onion, and feta cheese salad. / Domates, salatalık, soğan ve beyaz peynirli salata.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Peynirli Akdeniz Salata / Cheese Mediterranean Salad",
           "description": "Mediterranean salad with extra cheese. / Ekstra peynirli Akdeniz salatası.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         }
       ]
     }
@@ -269,115 +310,134 @@
           "title": "Americano / Americano",
           "description": "Espresso with hot water. / Sıcak su ile espresso.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Cappuccino / Cappuccino",
           "description": "Espresso with steamed milk and foam. / Buharlı süt ve köpüklü espresso.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Espresso / Espresso",
           "description": "Strong Italian-style coffee. / Güçlü İtalyan usulü kahve.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Double Espresso / Double Espresso",
           "description": "Double shot of espresso. / Çift shot espresso.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Filtre Kahve / Filter Coffee",
           "description": "Brewed filter coffee. / Demlenmiş filtre kahve.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Sütlü Filtre Kahve / Milk Filter Coffee",
           "description": "Filter coffee with milk. / Sütlü filtre kahve.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Latte / Latte",
           "description": "Espresso with steamed milk. / Buharlı sütlü espresso.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Türk Kahvesi / Turkish Coffee",
           "description": "Traditional Turkish coffee brewed in a cezve. / Cezvede pişirilen geleneksel Türk kahvesi.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Double Türk Kahvesi / Double Turkish Coffee",
           "description": "Double serving of Turkish coffee. / Çift porsiyon Türk kahvesi.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Sahlep / Sahlep",
           "description": "Hot milk drink with salep powder and cinnamon. / Salep tozu ve tarçınlı sıcak süt içeceği.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Nescafe / Nescafe",
           "description": "Instant coffee. / Hazır kahve.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Sütlü Nescafe / Milk Nescafe",
           "description": "Instant coffee with milk. / Sütlü hazır kahve.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Sıcak Çikolata / Hot Chocolate",
           "description": "Rich hot chocolate. / Yoğun sıcak çikolata.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Sütlü Türk Kahvesi / Milk Turkish Coffee",
           "description": "Turkish coffee with milk. / Sütlü Türk kahvesi.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Bardak Çay / Cup of Tea",
           "description": "Turkish tea served in a glass. / Bardakta servis edilen Türk çayı.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Fincan Çay / Cup of Tea in a Cup",
           "description": "Turkish tea served in a cup. / Fincanda servis edilen Türk çayı.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Bitki Çayları / Herbal Teas",
           "description": "Assorted herbal teas. / Çeşitli bitki çayları.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Süt / Milk",
           "description": "Hot milk. / Sıcak süt.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Ballı Süt / Honey Milk",
           "description": "Hot milk with honey. / Ballı sıcak süt.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         }
       ]
     },
@@ -388,73 +448,85 @@
           "title": "Meyve Suyu / Fruit Juice",
           "description": "Assorted fruit juices. / Çeşitli meyve suları.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Cola / Cola",
           "description": "Chilled cola. / Soğuk kola.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Fanta / Fanta",
           "description": "Chilled orange soda. / Soğuk portakallı gazoz.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Ice Tea / Iced Tea",
           "description": "Chilled iced tea. / Soğuk buzlu çay.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Maden Suyu / Mineral Water",
           "description": "Sparkling mineral water. / Maden suyu.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Meyveli Maden Suyu / Fruit Mineral Water",
           "description": "Fruit-flavored mineral water. / Meyveli maden suyu.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Su / Water",
           "description": "Still water. / Su.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Soğuk Kahve / Cold Coffee",
           "description": "Chilled coffee. / Soğuk kahve.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Sütlü Soğuk Kahve / Milk Cold Coffee",
           "description": "Cold coffee with milk. / Sütlü soğuk kahve.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Ayran / Ayran",
           "description": "Traditional yogurt drink. / Geleneksel yoğurt içeceği.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Churchill / Churchill",
           "description": "Refreshing drink with mineral water, lemon, and salt. / Maden suyu, limon ve tuzlu ferahlatıcı içecek.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Gazoz / Soda",
           "description": "Traditional Turkish soda. / Geleneksel Türk gazozu.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         }
       ]
     }
@@ -467,43 +539,50 @@
           "title": "Tiramisu / Tiramisu",
           "description": "Coffee-soaked ladyfingers with mascarpone cream. / Kahveye batırılmış kedidili bisküvi ve mascarpone kreması.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Browni / Brownie",
           "description": "Chocolate brownie. / Çikolatalı browni.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Canpi Tatlı / Canpi Dessert",
           "description": "Canpikafe's special homemade dessert. / Canpikafe'nin özel ev yapımı tatlısı.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Havuçlu Muhallebili Tatlı / Carrot Semolina Dessert",
           "description": "Carrot, semolina, and milk pudding dessert. / Havuç, irmik ve sütlü muhallebi tatlısı.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Magnolya / Magnolia",
           "description": "Creamy dessert with milk, cream, and cookies. / Süt, krema ve bisküvili kremsi tatlı.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Sütlaç / Rice Pudding",
           "description": "Traditional Turkish rice pudding. / Geleneksel Türk sütlacı.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         },
         {
           "title": "Kurabiye / Cookies",
           "description": "Homemade Turkish cookies. / Ev yapımı Türk kurabiyeleri.",
           "price": 0,
-          "featured": false
+          "featured": false,
+          "hidden": false
         }
       ]
     }
