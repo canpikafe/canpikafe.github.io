@@ -42,6 +42,10 @@ content:
                 type: boolean
                 label: Dish of the Day / Special
                 default: false
+              - name: hidden
+                type: boolean
+                label: Hide from menu
+                default: false
               - name: badge
                 type: string
                 label: Badge Text
@@ -79,6 +83,10 @@ content:
                 type: boolean
                 label: Special
                 default: false
+              - name: hidden
+                type: boolean
+                label: Hide from menu
+                default: false
               - name: badge
                 type: string
                 label: Badge Text
@@ -115,6 +123,10 @@ content:
               - name: featured
                 type: boolean
                 label: Special
+                default: false
+              - name: hidden
+                type: boolean
+                label: Hide from menu
                 default: false
               - name: badge
                 type: string
