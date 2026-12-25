@@ -261,6 +261,7 @@
           "title": "Köfte / Minced Meat",
           "description": "Grilled Turkish meatballs served with salad. / Izgara köfte, salata ile servis edilir.",
           "price": 0,
+          "image": "/public/uploads/Minced_Meat.jpg",
           "featured": false,
           "hidden": false
         },
@@ -268,6 +269,7 @@
           "title": "Menemen / Menemen",
           "description": "Scrambled eggs with tomatoes, peppers, and spices. / Domates, biber ve baharatlı yumurta yemeği.",
           "price": 0,
+          "image": "/public/uploads/Menemen.jpg",
           "featured": false,
           "hidden": false
         },
@@ -275,6 +277,7 @@
           "title": "Canpi Burger / Canpi Burger",
           "description": "Homemade burger with beef patty, cheese, and salad. / Ev yapımı köfte, peynir ve salatalı burger.",
           "price": 0,
+          "image": "/public/uploads/Canpi_Burger.jpg",
           "featured": false,
           "hidden": false
         }
