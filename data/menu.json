@@ -20,7 +20,7 @@
           "title": "Sade Omlet / Plain Omelet",
           "description": "Fluffy eggs cooked with butter and a pinch of salt. / Tereyağı ve bir tutam tuz ile pişirilmiş yumurta.",
           "price": 0,
-          "image": "/public/uploads/Sade_Omlet3.jpg",
+          "image": "/public/uploads/Sade_Omlet (1).jpg",
           "featured": false,
           "hidden": false
         },
@@ -28,7 +28,7 @@
           "title": "Peynirli Omlet / Cheese Omelet with Herbs",
           "description": "Omelet filled with lor cheese and fresh herbs. / Lor peyniri ve taze otlar ile doldurulmuş omlet.",
           "price": 0,
-          "image": "/public/uploads/Peynirli_Omlet2.jpg",
+          "image": "/public/uploads/Peynirli_Omlet.jpg",
           "featured": false,
           "hidden": false
         },
@@ -36,7 +36,7 @@
           "title": "Kaşarlı Omlet / Cheddar Omelet",
           "description": "Omelet with melted cheddar cheese. / Eritilmiş kaşar peynirli omlet.",
           "price": 0,
-          "image": "/public/uploads/Cheddar_Omelet.png",
+          "image": "/public/uploads/Cheddar_Omelet.jpg",
           "featured": false,
           "hidden": false
         },
@@ -44,7 +44,7 @@
           "title": "Karışık Omlet / Mixed Omelet (with sausage and cheddar)",
           "description": "Omelet with sucuk (Turkish sausage) and cheddar. / Sucuk ve kaşar peynirli omlet.",
           "price": 0,
-          "image": "/public/uploads/Mixed_Omelet.png",
+          "image": "/public/uploads/Mixed_Omelet.jpg",
           "featured": false,
           "hidden": false
         },
@@ -52,7 +52,7 @@
           "title": "Kavurmalı Kaşarlı Omlet / Minced Meat and Cheddar Omelet",
           "description": "Omelet with sautéed minced meat and cheddar. / Kavurma ve kaşar peynirli omlet.",
           "price": 0,
-          "image": "/public/uploads/Minced_Meat_Omelet.png",
+          "image": "/public/uploads/Minced_Meat_Omelet.jpg",
           "featured": false,
           "hidden": false
         }
